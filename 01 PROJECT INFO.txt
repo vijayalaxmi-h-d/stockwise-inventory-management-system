@@ -1,0 +1,12 @@
+
+
+**Instructions**
+- Install the Requirements: pip install -r requirements.txt
+- Then, make database migrations: python manage.py makemigrationspython manage.py makemigrations
+- python manage.py createsuperuser --> To create superuser
+     -->enter username,email,password,re-password
+- And finally, run the application: python manage.py runserver
+
+For Admin Account, please create one with superuser!
+     Usernmae: Admin
+     password: Admin@123$$$
